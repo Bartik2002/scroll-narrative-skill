@@ -1,9 +1,6 @@
 # Scroll Narrative — a Codex skill by thuk.studio
 
 Build original, art-directed websites whose scroll motion tells a coherent story.
-
-Inspired by an interaction study of [Coping With Capitalism](https://copingwithcapitalism.com/) on 9 December 2026. This repository contains original instructions and analysis, not that website's source, assets, or a clone.
-
 ## Use
 Copy `skills/scroll-narrative` into `~/.codex/skills/` (or your configured Codex skills directory), then start a new Codex session.
 
